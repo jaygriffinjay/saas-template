@@ -6,11 +6,11 @@ export default function HomePage() {
 		<main className={styles.page}>
 			<header className={styles.header}>
 				<div className={styles.headerInner}>
-					<a aria-label="Bootstrap SaaS App home" className={styles.brand} href="/">
+					<a aria-label="SaaS Template home" className={styles.brand} href="/">
 						<span className={styles.brandMark}>
 							b
 						</span>
-						<span className={styles.brandName}>Bootstrap SaaS App</span>
+						<span className={styles.brandName}>SaaS Template</span>
 					</a>
 					<span className={styles.tagline}>
 						A little space to try things out

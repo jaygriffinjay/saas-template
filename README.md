@@ -1,6 +1,6 @@
-# Boostrap SaaS App
+# SaaS Template
 
-![Bootstrap SaaS App homepage](assets/homepage.png)
+![SaaS Template homepage](assets/homepage.png)
 
 A personal starter for Next.js 16, Neon Postgres and Managed Auth, Drizzle ORM, Tailwind CSS v4, and shadcn/Neobrutalism UI.
 

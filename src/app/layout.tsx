@@ -5,7 +5,7 @@ import { Geist } from "next/font/google";
 
 import { env } from "@/env";
 
-const appName = "bootstrap-saas-app";
+const appName = "saas-template";
 const description = "A SaaS starter built with Next.js, Neon Postgres, and magic-link authentication.";
 
 export const metadata: Metadata = {
